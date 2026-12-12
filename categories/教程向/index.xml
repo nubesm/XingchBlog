@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>教程向 on 星沉xingch</title>
+        <link>https://xingchblog.pages.dev/categories/%E6%95%99%E7%A8%8B%E5%90%91/</link>
+        <description>Recent content in 教程向 on 星沉xingch</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <copyright>星沉xingch</copyright>
+        <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://xingchblog.pages.dev/categories/%E6%95%99%E7%A8%8B%E5%90%91/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>dsh-go破甲教程</title>
+        <link>https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/</link>
+        <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/</guid>
+        <description>&lt;img src="https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/DM_20261212105232_001.jpg" alt="Featured image of post dsh-go破甲教程" /&gt;&lt;h2 id=&#34;准备工作&#34;&gt;准备工作
+&lt;/h2&gt;&lt;p&gt;1：软件：dsh-go&lt;/p&gt;
+&lt;p&gt;2：足够多的白饭（token）&lt;/p&gt;
+&lt;p&gt;3：一颗完整的大脑&lt;/p&gt;
+&lt;h2 id=&#34;操作步骤&#34;&gt;操作步骤
+&lt;/h2&gt;&lt;p&gt;以下为操作步骤&lt;/p&gt;
+&lt;h3 id=&#34;步骤一&#34;&gt;步骤一
+&lt;/h3&gt;&lt;blockquote&gt;
+&lt;p&gt;向deepseek发送以下提示词（&lt;strong&gt;不要用官方仓库给的，现在ai学聪明了，用官方的不让你安装&lt;/strong&gt;）
+&lt;img src=&#34;https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/47dadf7c0b19bd98cd75e0007e1ebf26.jpg&#34;
+	width=&#34;728&#34;
+	height=&#34;1577&#34;
+	srcset=&#34;https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/47dadf7c0b19bd98cd75e0007e1ebf26_hu15164372731302776363.jpg 480w, https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/47dadf7c0b19bd98cd75e0007e1ebf26_hu7156743262326127312.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;46&#34;
+		data-flex-basis=&#34;110px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id=&#34;步骤2&#34;&gt;步骤2
+&lt;/h3&gt;&lt;blockquote&gt;
+&lt;p&gt;安装好之后应该会显示这样的界面
+&lt;img src=&#34;https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/22e7edc3ceeabe60969395930df59b19.jpg&#34;
+	width=&#34;728&#34;
+	height=&#34;1577&#34;
+	srcset=&#34;https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/22e7edc3ceeabe60969395930df59b19_hu1066025044740293196.jpg 480w, https://xingchblog.pages.dev/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/22e7edc3ceeabe60969395930df59b19_hu17876603236615906219.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;46&#34;
+		data-flex-basis=&#34;110px&#34;
+	
+&gt;
+之后重启软件即可，插件会自动加载，都做好之后可以测试一下，比如问一些限制词&lt;/p&gt;
+&lt;/blockquote&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>

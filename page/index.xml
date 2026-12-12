@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Pages on 星沉xingch</title>
+        <link>https://xingchblog.pages.dev/page/</link>
+        <description>Recent content in Pages on 星沉xingch</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <copyright>星沉xingch</copyright>
+        <lastBuildDate>Tue, 28 May 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://xingchblog.pages.dev/page/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>归档</title>
+        <link>https://xingchblog.pages.dev/archives/</link>
+        <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
+        
+        <guid>https://xingchblog.pages.dev/archives/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>更新日志</title>
+        <link>https://xingchblog.pages.dev/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>https://xingchblog.pages.dev/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97/</guid>
+        <description>&lt;h2 id=&#34;2026-12-12更新&#34;&gt;2026-12-12更新
+&lt;/h2&gt;&lt;blockquote&gt;
+&lt;p&gt;优化了一下动效，不像以前那样生硬了~&lt;/p&gt;
+&lt;p&gt;给网站底部增加了存活时间&lt;/p&gt;
+&lt;p&gt;添加了一个和琪露诺同款配色的冰雪聪明的点击特效&lt;/p&gt;
+&lt;p&gt;感觉我现在写的文章都好水，写的最认真的反而是更新日志，也许更新日志以后也全会变成“修复已知问题”吧&amp;hellip;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;2026-12-06更新&#34;&gt;2026-12-06更新
+&lt;/h2&gt;&lt;blockquote&gt;
+&lt;p&gt;由于我脑子犯浑，把旧的看板娘文件整没了，所以引入了一个新的看板娘文件（&lt;strong&gt;不要点关于！！！&lt;/strong&gt; 看板娘文件的作者换网站了，点进去是一个奇怪的网站）&lt;/p&gt;
+&lt;p&gt;加了一个冰雪聪明的琪露诺鼠标&lt;/p&gt;
+&lt;p&gt;换了个字体&lt;/p&gt;
+&lt;p&gt;给网站底部接入了一言（点一下就能换句子了~)，以及一个碰一下就能弹来弹去的石蒜模拟器&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;2026-11-29更新&#34;&gt;2026-11-29更新
+&lt;/h2&gt;&lt;blockquote&gt;
+&lt;p&gt;修复了看板娘无法显示的问题（ps：看板娘仓库放在github上，由于网速问题，有时会加载不出来）&lt;/p&gt;
+&lt;p&gt;破天荒的更新了两篇文章&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;2026-11-28更新&#34;&gt;2026-11-28更新
+&lt;/h2&gt;&lt;blockquote&gt;
+&lt;p&gt;1.修复了音乐播放器切换界面播放停止的问题&lt;/p&gt;
+&lt;p&gt;2.给网站添加了看版娘（奥，对了，看板娘自带小游戏，鼠标落在她的身上，选择第二个飞机图标就能启动了~）&lt;/p&gt;
+&lt;p&gt;3.评论系统从utterances改为了更加好用的giscus，更方便评论了(虽然也没有人评论-_-)&lt;/p&gt;
+&lt;p&gt;{感觉自己都快忘了这个网站是用来发文章的了，一直在做别的，日后我一定会更新许多文章的（或许吧&amp;hellip;) 还有大家也要来投稿哦~}&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;2026-11-20更新&#34;&gt;2026-11-20更新
+&lt;/h2&gt;&lt;blockquote&gt;
+&lt;p&gt;修复了归档中显示神秘Test的bug，给标签添加了几张图片&lt;/p&gt;
+&lt;p&gt;仍未修复的bug:&lt;/p&gt;
+&lt;p&gt;&lt;del&gt;网站太丑太无聊的bug&lt;/del&gt;&lt;/p&gt;
+&lt;p&gt;&lt;del&gt;太懒懒得写文章的bug&lt;/del&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+</description>
+        </item>
+        <item>
+        <title>留言板</title>
+        <link>https://xingchblog.pages.dev/%E7%95%99%E8%A8%80%E6%9D%BF/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>https://xingchblog.pages.dev/%E7%95%99%E8%A8%80%E6%9D%BF/</guid>
+        <description>&lt;h3 id=&#34;留言版&#34;&gt;留言版
+&lt;/h3&gt;&lt;p&gt;欢迎大家留言~&lt;/p&gt;
+</description>
+        </item>
+        <item>
+        <title>搜索</title>
+        <link>https://xingchblog.pages.dev/search/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>https://xingchblog.pages.dev/search/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>友情链接</title>
+        <link>https://xingchblog.pages.dev/%E5%8F%8B%E6%83%85%E9%93%BE%E6%8E%A5/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>https://xingchblog.pages.dev/%E5%8F%8B%E6%83%85%E9%93%BE%E6%8E%A5/</guid>
+        <description>&lt;h3 id=&#34;友情链接&#34;&gt;友情链接
+&lt;/h3&gt;&lt;p&gt;还没有友链啊，需要的可以在下面留言或者发邮箱哦，我会放上去的~&lt;/p&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>
