@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>小记 on 星沉xingch</title>
+        <link>https://blog.xingch.ccwu.cc/categories/%E5%B0%8F%E8%AE%B0/</link>
+        <description>Recent content in 小记 on 星沉xingch</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <copyright>星沉xingch</copyright>
+        <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://blog.xingch.ccwu.cc/categories/%E5%B0%8F%E8%AE%B0/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>零成本在2026注册一个域名</title>
+        <link>https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/</link>
+        <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/</guid>
+        <description>&lt;img src="https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/0.jpg" alt="Featured image of post 零成本在2026注册一个域名" /&gt;&lt;h2 id=&#34;准备工作&#34;&gt;准备工作
+&lt;/h2&gt;&lt;p&gt;1.域名注册网站账号，这个平台提供3个获取免费域名的机会，若想得到更多，需使用邀请码（邀请码主播放在评论区了）&lt;em&gt;&lt;a class=&#34;link&#34; href=&#34;https://my.dnshe.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;注册点这&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;2.cloudflare账号（用于域名托管）&lt;/p&gt;
+&lt;h2 id=&#34;注册域名&#34;&gt;注册域名
+&lt;/h2&gt;&lt;p&gt;1.点击注册新域名
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/1.JPG&#34;
+	width=&#34;1907&#34;
+	height=&#34;1027&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/1_hu12233006667678897122.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/1_hu13175368053237149091.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;185&#34;
+		data-flex-basis=&#34;445px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;2.输入你想要的域名（根域名建议选ccwu.cc，这个有十年免费时长）
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/2.JPG&#34;
+	width=&#34;1905&#34;
+	height=&#34;1052&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/2_hu10704197103083033484.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/2_hu5373913984718292524.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;181&#34;
+		data-flex-basis=&#34;434px&#34;
+	
+&gt;
+完成后点确认注册&lt;/p&gt;
+&lt;h2 id=&#34;clouflare托管&#34;&gt;clouflare托管
+&lt;/h2&gt;&lt;p&gt;1.来到clouflare点击右侧的域名
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/3.JPG&#34;
+	width=&#34;1601&#34;
+	height=&#34;737&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/3_hu13476402607608387970.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/3_hu14607190657169604436.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;217&#34;
+		data-flex-basis=&#34;521px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;2.点击添加域名，然后点连接现有域名
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/4.JPG&#34;
+	width=&#34;1916&#34;
+	height=&#34;937&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/4_hu14632804498049883848.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/4_hu17845997996351362836.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;204&#34;
+		data-flex-basis=&#34;490px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;3.输入刚刚注册的域名，然后点击免费方案
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/6.JPG&#34;
+	width=&#34;1583&#34;
+	height=&#34;692&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/6_hu1608222655599695827.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/6_hu7675823534484726429.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;228&#34;
+		data-flex-basis=&#34;549px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;4.滑到最下面点击继续前往激活
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/7.JPG&#34;
+	width=&#34;1416&#34;
+	height=&#34;933&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/7_hu3475033207263350369.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/7_hu1136703016415270783.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;151&#34;
+		data-flex-basis=&#34;364px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;5.复制两条cloudflare名称服务器
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/8.JPG&#34;
+	width=&#34;1188&#34;
+	height=&#34;812&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/8_hu8144639397361991864.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/8_hu5704873981396558713.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;146&#34;
+		data-flex-basis=&#34;351px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;6.回到域名注册网站，点击管理域名，点击dns服务器，将复制的两条粘贴在上面
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/9.JPG&#34;
+	width=&#34;1354&#34;
+	height=&#34;909&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/9_hu9236055368445118059.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/9_hu10669571227223789615.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;148&#34;
+		data-flex-basis=&#34;357px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;7.回到cloudlfare，点击我已更新名称服务器
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/11.JPG&#34;
+	width=&#34;1052&#34;
+	height=&#34;910&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/11_hu4625644886079167815.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/11_hu4293471036737411664.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;115&#34;
+		data-flex-basis=&#34;277px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;完成后会显示这样的界面
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/12.JPG&#34;
+	width=&#34;1138&#34;
+	height=&#34;841&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/12_hu12581940409532148541.JPG 480w, https://blog.xingch.ccwu.cc/p/%E9%9B%B6%E6%88%90%E6%9C%AC%E5%9C%A82026%E6%B3%A8%E5%86%8C%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/12_hu15263767309167772938.JPG 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;135&#34;
+		data-flex-basis=&#34;324px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;之后要等待几小时，看见成功就说明托管成功了&lt;/p&gt;
+</description>
+        </item>
+        <item>
+        <title>dsh-go破甲教程</title>
+        <link>https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/</link>
+        <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/</guid>
+        <description>&lt;img src="https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/DM_20261212105232_001.jpg" alt="Featured image of post dsh-go破甲教程" /&gt;&lt;h2 id=&#34;准备工作&#34;&gt;准备工作
+&lt;/h2&gt;&lt;p&gt;1：软件：dsh-go&lt;/p&gt;
+&lt;p&gt;2：足够多的白饭（token）&lt;/p&gt;
+&lt;p&gt;3：一颗完整的大脑&lt;/p&gt;
+&lt;h2 id=&#34;操作步骤&#34;&gt;操作步骤
+&lt;/h2&gt;&lt;p&gt;以下为操作步骤&lt;/p&gt;
+&lt;h3 id=&#34;步骤一&#34;&gt;步骤一
+&lt;/h3&gt;&lt;blockquote&gt;
+&lt;p&gt;向deepseek发送以下提示词（&lt;strong&gt;不要用官方仓库给的，现在ai学聪明了，用官方的不让你安装&lt;/strong&gt;）
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/47dadf7c0b19bd98cd75e0007e1ebf26.jpg&#34;
+	width=&#34;728&#34;
+	height=&#34;1577&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/47dadf7c0b19bd98cd75e0007e1ebf26_hu15164372731302776363.jpg 480w, https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/47dadf7c0b19bd98cd75e0007e1ebf26_hu7156743262326127312.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;46&#34;
+		data-flex-basis=&#34;110px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id=&#34;步骤2&#34;&gt;步骤2
+&lt;/h3&gt;&lt;blockquote&gt;
+&lt;p&gt;安装好之后应该会显示这样的界面
+&lt;img src=&#34;https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/22e7edc3ceeabe60969395930df59b19.jpg&#34;
+	width=&#34;728&#34;
+	height=&#34;1577&#34;
+	srcset=&#34;https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/22e7edc3ceeabe60969395930df59b19_hu1066025044740293196.jpg 480w, https://blog.xingch.ccwu.cc/p/dsh-go%E7%A0%B4%E7%94%B2%E6%95%99%E7%A8%8B/22e7edc3ceeabe60969395930df59b19_hu17876603236615906219.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;46&#34;
+		data-flex-basis=&#34;110px&#34;
+	
+&gt;
+之后重启软件即可，插件会自动加载，都做好之后可以测试一下，比如问一些限制词&lt;/p&gt;
+&lt;/blockquote&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>
